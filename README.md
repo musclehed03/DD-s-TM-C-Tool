@@ -1,3 +1,7 @@
+[![DD's TM/C Tool](card-repo.png)](https://github.com/musclehed03)
+
+[github.com/musclehed03](https://github.com/musclehed03) · [dollhousedeviants.com](https://dollhousedeviants.com)
+
 # DD's TM/C Tool
 
 **Trademark / Copyright Checker for app interfaces — the check devs miss at first.**
