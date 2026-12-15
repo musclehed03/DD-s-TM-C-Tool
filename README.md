@@ -76,3 +76,15 @@ This tool produces a sourced risk audit. It is **not** legal advice and not a la
 ---
 
 Built by Sonja Kelley / Dollhouse Deviants.
+
+## First customer
+
+[Flow-Tube: Dollhouse Deviants Tuned](https://github.com/musclehed03/Flow-Desktop) — our own music-video-first player gets audited first, in the open.
+
+## Honest limits
+
+This tool produces a sourced risk audit. It is **not** legal advice and not a lawyer's clearance. Trademark checks query/link real registers (USPTO etc.) rather than guessing.
+
+---
+
+Built by Sonja Kelley / Dollhouse Deviants.
