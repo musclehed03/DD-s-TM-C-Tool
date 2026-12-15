@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dd-tmc-tool"
+version = "0.1.0"
+description = "DD's TM/C Tool — trademark/copyright risk checker for app interfaces"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sonja Kelley / Dollhouse Deviants" }]
+dependencies = []
+
+[project.optional-dependencies]
+screenshots = ["Pillow"]
+
+[project.scripts]
+tmc = "tmc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tmc*"]
+
+[tool.setuptools.package-data]
+tmc = ["data/*.json"]
