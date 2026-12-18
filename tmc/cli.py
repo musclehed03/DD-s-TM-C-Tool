@@ -29,9 +29,9 @@ def _cmd_scan(args) -> int:
     inv = inventory_path(args.path)
     findings = run_checks(inv, reg)
     if args.format == "json":
-        print(json.dumps(report_dict(inv, findings), indent=2))
+        print(json.dumps(report_dict(inv, findings, reg), indent=2))
     else:
-        print(render_markdown(inv, findings))
+        print(render_markdown(inv, findings, reg))
     if args.fail_on:
         threshold = RISK_ORDER[args.fail_on]
         if any(RISK_ORDER[f.risk] >= threshold for f in findings):

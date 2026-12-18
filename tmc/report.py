@@ -23,10 +23,25 @@ def summarize(findings: list[Finding]) -> dict:
     return {level: counts.get(level, 0) for level in RISK_LEVELS}
 
 
-def report_dict(inv: Inventory, findings: list[Finding]) -> dict:
+def coverage_dict(reg) -> dict:
+    """What this run actually checked: the registry file, its fingerprint,
+    its size, and its own description of the trade it covers."""
+    if reg is None:
+        return {}
+    return {
+        "registry_file": reg.source_name,
+        "registry_sha256": reg.source_sha256,
+        "protected_terms": len(reg.terms),
+        "generic_terms": len(reg.generic_terms),
+        "registry_note": reg.note,
+    }
+
+
+def report_dict(inv: Inventory, findings: list[Finding], reg=None) -> dict:
     return {
         "tool": "DD's TM/C Tool",
         "disclaimer": DISCLAIMER,
+        "coverage": coverage_dict(reg),
         "files_scanned": inv.files_scanned,
         "strings_inventoried": len(inv.items),
         "icons_inventoried": len(inv.icons),
@@ -35,7 +50,7 @@ def report_dict(inv: Inventory, findings: list[Finding]) -> dict:
     }
 
 
-def render_markdown(inv: Inventory, findings: list[Finding]) -> str:
+def render_markdown(inv: Inventory, findings: list[Finding], reg=None) -> str:
     summary = summarize(findings)
     lines = [
         "# DD's TM/C Tool — risk report",
@@ -45,6 +60,19 @@ def render_markdown(inv: Inventory, findings: list[Finding]) -> str:
         f"Files scanned: {inv.files_scanned} · strings/tooltips inventoried: "
         f"{len(inv.items)} · icon imports: {len(inv.icons)}",
         "",
+    ]
+    cov = coverage_dict(reg)
+    if cov:
+        lines += [
+            "## Coverage — what this run checked",
+            "",
+            f"- Registry: `{cov['registry_file']}` (sha256 `{cov['registry_sha256'][:16]}…`) — "
+            f"{cov['protected_terms']} protected terms, {cov['generic_terms']} generic terms",
+            f"- Registry scope: {cov['registry_note']}",
+            "- Anything outside that registry's trade was **not** checked by this run.",
+            "",
+        ]
+    lines += [
         "| Risk | Count |",
         "|---|---|",
     ]

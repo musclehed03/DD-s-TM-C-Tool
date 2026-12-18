@@ -7,6 +7,7 @@ registry file with the same schema to extend or replace the seed list.
 
 from __future__ import annotations
 
+import hashlib
 import json
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -51,6 +52,11 @@ class Registry:
     tooltip_phrases: list[TooltipPhrase] = field(default_factory=list)
     icon_sets: list[IconSet] = field(default_factory=list)
     generic_icons: list[str] = field(default_factory=list)
+    # Provenance: which file produced this registry and what it covers, so a
+    # report can prove exactly what was (and was not) checked.
+    source_name: str = ""
+    source_sha256: str = ""
+    note: str = ""
 
     def icon_set(self, package: str) -> IconSet | None:
         for entry in self.icon_sets:
@@ -68,10 +74,14 @@ def _check_risk(risk: str, where: str) -> str:
 def load_registry(path: str | Path | None = None) -> Registry:
     """Load a registry JSON file (default: the bundled seed registry)."""
     p = Path(path) if path else _DEFAULT
-    raw = json.loads(p.read_text(encoding="utf-8"))
+    blob = p.read_bytes()
+    raw = json.loads(blob.decode("utf-8"))
     if raw.get("schema") != 1:
         raise ValueError(f"{p}: unsupported registry schema {raw.get('schema')!r} (expected 1)")
     return Registry(
+        source_name=p.name,
+        source_sha256=hashlib.sha256(blob).hexdigest(),
+        note=str(raw.get("note", "")),
         terms=[
             Term(
                 term=t["term"],
