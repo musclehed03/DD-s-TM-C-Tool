@@ -10,7 +10,11 @@ from .registry import RISK_LEVELS
 
 DISCLAIMER = (
     "Sourced risk audit — not legal advice, not a lawyer's clearance. "
-    "Verify flagged names in real trademark registers before acting."
+    "Verify flagged names in real trademark registers before acting. "
+    "Coverage is only the registries loaded for this run: a clean report "
+    "means no matches in those databases, not clearance in your trade or "
+    "market. Populate the tool with your own trade-specific registry "
+    "(--registry) before relying on a run outside the bundled seeds' trades."
 )
 
 

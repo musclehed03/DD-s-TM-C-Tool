@@ -1,0 +1,408 @@
+{
+  "generic_icons": [],
+  "generic_terms": [
+    "Spectrum Analyzer",
+    "Waveform",
+    "Oscilloscope",
+    "Kaleidoscope",
+    "Video Feedback",
+    "Feedback",
+    "Trails",
+    "Strobe",
+    "Beat Detection",
+    "FFT",
+    "Fast Fourier Transform",
+    "Spectrogram",
+    "Frequency Bands",
+    "Preset",
+    "Presets",
+    "Scene",
+    "Scenes",
+    "Full Screen",
+    "Projection Mapping",
+    "Edge Blending",
+    "Audio Reactive",
+    "Real-Time",
+    "Screensaver",
+    "Wireframe",
+    "Morphing",
+    "Pixel Shader",
+    "Smoothing",
+    "Decay",
+    "Threshold",
+    "Blend Mode",
+    "Spectrum",
+    "Radial",
+    "Particles",
+    "Visualizer",
+    "Music Visualizer",
+    "Latency Offset",
+    "Frame Rate Cap"
+  ],
+  "icon_sets": [],
+  "note": "Visualizer-domain pack for DD's TM/C Tool, researched 2026-12-17 for the Le'DeviantScope run. Companion to the 2026-12-12 seed registry (protected.json), which covers big music-player UI; this pack covers the visualizer/VJ field: commercial visualizers, the MilkDrop ecosystem, VJ software, and Android visualizer apps. Register-confirmed entries say so with serial/registration numbers (G-FORCE, TOUCHDESIGNER); every other product/feature name is flagged as a product name WITHOUT register confirmation, per its source field. This is a risk-audit seed list, not a legal register and not legal advice. Verify names in real registers (see `tmc uspto <term>`) before relying on any flag.",
+  "schema": 1,
+  "terms": [
+    {
+      "kind": "product name",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "An original energy/motion name in your own voice, e.g. 'Deviant Drive'",
+      "risk": "remove",
+      "source": "USPTO Reg. No. 3512537 (Serial 78646210), REGISTERED AND RENEWED, for 'downloadable computer software in the field of audio visualization'; owner defended the mark at the TTAB against NVIDIA (Opposition 91180913). Same field as Le'DeviantScope — never use as an own product, mode, or scene name.",
+      "term": "G-Force"
+    },
+    {
+      "kind": "product name",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "An original wireframe/mesh scene name, e.g. 'Pink Lattice'",
+      "risk": "change-advised",
+      "source": "SoundSpectrum's wireframe music visualizer, sold since 2007 (soundspectrum.com); SoundSpectrum's Terms of Use list WhiteCap among its trademarks. Product name, no register entry confirmed in this pass.",
+      "term": "WhiteCap"
+    },
+    {
+      "kind": "product name",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "An original deep-time/space scene name, e.g. 'Long Now'",
+      "risk": "change-advised",
+      "source": "SoundSpectrum's 3D music visualizer, launched Dec 2010 (soundspectrum.com); listed as a SoundSpectrum trademark in its Terms of Use. Product name, no register entry confirmed in this pass.",
+      "term": "Aeon"
+    },
+    {
+      "kind": "product name",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "An original calm-sky scene name, e.g. 'Slow Weather'",
+      "risk": "change-advised",
+      "source": "SoundSpectrum's cloud visualizer/screensaver, released Nov 2006 (soundspectrum.com); listed as a SoundSpectrum trademark in its Terms of Use. Product name, no register entry confirmed in this pass.",
+      "term": "SoftSkies"
+    },
+    {
+      "kind": "product name",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "An original seasonal scene name of your own",
+      "risk": "change-advised",
+      "source": "SoundSpectrum's seasonal visualizer collection, sold via soundspectrum.com and download catalogs as a SoundSpectrum, Inc. product. Product name, no register entry confirmed in this pass.",
+      "term": "Winter Wonders"
+    },
+    {
+      "kind": "product name",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "An original player name of your own",
+      "risk": "change-advised",
+      "source": "SoundSpectrum's iOS visual music player (soundspectrum.com/tunr); its Terms of Use name Tunr among SoundSpectrum's registered trademarks/trademarks. Product name; register number not confirmed in this pass.",
+      "term": "Tunr"
+    },
+    {
+      "kind": "feature name",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "An original all-access tier name, e.g. 'Full Scope Pass'",
+      "risk": "change-advised",
+      "source": "SoundSpectrum's subscription tier for the Tunr visualizer ('TunrVision: the full visual experience', soundspectrum.com/tunr); named in SoundSpectrum's Terms of Use as its trademark. Feature name; register number not confirmed in this pass.",
+      "term": "TunrVision"
+    },
+    {
+      "kind": "feature terminology",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "'Wave form' or 'wave figure' in ordinary words, or your own coinage, e.g. 'ScopeShape'",
+      "risk": "change-advised",
+      "source": "SoundSpectrum's coined camel-case term for the animated waveform objects its visualizers morph between ('G-Force adds 7 new WaveShapes', soundspectrum.com news). Vendor feature terminology, not a confirmed registration.",
+      "term": "WaveShape"
+    },
+    {
+      "kind": "feature terminology",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "'Color palette' or 'palette' in ordinary words",
+      "risk": "change-advised",
+      "source": "SoundSpectrum's coined camel-case term for its visualizers' palettes ('WhiteCap adds 8 new ColorSchemes', soundspectrum.com news). Vendor feature terminology, not a confirmed registration; the two-word phrase 'color scheme' is generic.",
+      "term": "ColorScheme"
+    },
+    {
+      "kind": "product name",
+      "owner": "SoundSpectrum, Inc.",
+      "replacement": "An original export-tool name, e.g. 'Scope Export'",
+      "risk": "change-advised",
+      "source": "SoundSpectrum's utility for exporting G-Force/WhiteCap output to video (soundspectrum.com; encyclopedia summary of the product line). Product name, no register entry confirmed in this pass. Bare 'Darkroom' alone is a generic photo term.",
+      "term": "SoundSpectrum Darkroom"
+    },
+    {
+      "kind": "product name",
+      "owner": "Winamp Group (formerly Radionomy/Llama Group); created by Ryan Geiss for Nullsoft",
+      "replacement": "An original feedback-engine name, e.g. 'Deviant Feedback' — or, for compatibility only, 'runs classic .milk presets'",
+      "risk": "change-advised",
+      "source": "Ryan Geiss's 2001 Winamp visualization plug-in (Wikipedia, 'MilkDrop'); the Winamp/Nullsoft marks are treated as their owners' trademarks in independent write-ups, and the name heads a large preset ecosystem (.milk files). No live USPTO registration for the visualizer was found in this pass (the USPTO 'MILKDROP' hits are unrelated breast-pump/restaurant filings, both abandoned) — flag is for the famous product name, not a confirmed registration. Naming actual .milk preset compatibility is nominative-style use; branding an own mode 'MilkDrop' is not.",
+      "term": "MilkDrop"
+    },
+    {
+      "kind": "product name",
+      "owner": "Ryan Geiss / Nullsoft (Winamp)",
+      "replacement": "An original engine name of your own",
+      "risk": "change-advised",
+      "source": "The 1998 Geiss plug-in for Winamp, Ryan Geiss's predecessor to MilkDrop (Wikipedia, 'MilkDrop' history). A creator's surname used as a product name; no register entry confirmed in this pass.",
+      "term": "Geiss"
+    },
+    {
+      "kind": "product name",
+      "owner": "projectM team (open source)",
+      "replacement": null,
+      "risk": "nominative",
+      "source": "Open-source (LGPL 2.1) OpenGL reimplementation of MilkDrop, bundled into Clementine, Poweramp, Qmmp and others (Wikipedia, 'MilkDrop' forks table). Naming the actual engine/library you ship or interoperate with is nominative; keep its license notices. Never present it as your own brand.",
+      "term": "projectM"
+    },
+    {
+      "kind": "product name",
+      "owner": "Jordan Berg et al. (open source)",
+      "replacement": null,
+      "risk": "nominative",
+      "source": "MIT-licensed WebGL implementation of MilkDrop (2018), used by Webamp/Internet Archive (Wikipedia, 'MilkDrop' forks table). Naming the actual library is nominative; keep its license notice. Never present it as your own brand.",
+      "term": "butterchurn"
+    },
+    {
+      "kind": "product name",
+      "owner": "Nullsoft / Winamp Group",
+      "replacement": "An original studio/builder name, e.g. 'Scope Atelier'",
+      "risk": "change-advised",
+      "source": "Nullsoft's Winamp visualization construction kit (AVS), designed by Justin Frankel, shipped with Winamp 2.61 in 2000; open-sourced 2005 (Wikipedia, 'Advanced Visualization Studio'). Product name, no register entry confirmed in this pass. The acronym 'AVS' alone is widely reused in other fields.",
+      "term": "Advanced Visualization Studio"
+    },
+    {
+      "kind": "feature name",
+      "owner": "Nullsoft / Winamp Group",
+      "replacement": "'Scripted scope' or 'formula scope' in ordinary words",
+      "risk": "change-advised",
+      "source": "AVS's best-known scriptable component ('Render/SuperScope', a programmable XY plotter) (Wikipedia, 'Advanced Visualization Studio'). Coined feature name, no register entry confirmed in this pass. Especially relevant: Le'DeviantScope's own name contains 'Scope' — never pair it with 'Super'.",
+      "term": "SuperScope"
+    },
+    {
+      "kind": "visualization name",
+      "owner": "Microsoft",
+      "replacement": "An original bars/wave scene name, e.g. 'Bars in Motion'",
+      "risk": "change-advised",
+      "source": "One of the three visualizations still shipping in Windows Media Player Legacy (present since WMP 7) (Wikipedia, 'Windows Media Player', Visualizations). Product feature name, no register entry confirmed in this pass. The separate generic words 'bars' and 'waves' are fine.",
+      "term": "Bars and Waves"
+    },
+    {
+      "kind": "visualization name",
+      "owner": "Microsoft",
+      "replacement": "An original color-music scene name, e.g. 'Color in Time'",
+      "risk": "change-advised",
+      "source": "Windows Media Player 7/8 bundled visualization, dropped from WMP 9 onward (Wikipedia, 'Windows Media Player', Visualizations). Legacy product feature name, no register entry confirmed in this pass.",
+      "term": "Musical Colors"
+    },
+    {
+      "kind": "visualization name",
+      "owner": "Microsoft",
+      "replacement": "An original coined scene name of your own",
+      "risk": "change-advised",
+      "source": "Windows Media Player 7–10 visualization, removed in WMP 11 (Wikipedia, 'Windows Media Player', Visualizations). Coined, distinctive name; no register entry confirmed in this pass.",
+      "term": "Plenoptic"
+    },
+    {
+      "kind": "visualization name",
+      "owner": "Microsoft",
+      "replacement": "An original transformation scene name, e.g. 'Transmute'",
+      "risk": "change-advised",
+      "source": "Windows Media Player visualization introduced in WMP 9 and still shipping in WMP Legacy (Wikipedia, 'Windows Media Player', Visualizations). The word is an ordinary English word, but as a named visualization in an audio app it tracks Microsoft's feature name; no register entry confirmed in this pass.",
+      "term": "Alchemy"
+    },
+    {
+      "kind": "product name",
+      "owner": "Scott Draves / Electric Sheep project",
+      "replacement": "An original generative-art name of your own",
+      "risk": "change-advised",
+      "source": "Scott Draves's distributed fractal-flame screensaver, first released 1999, still distributed for desktop, Android and Apple TV (Wikipedia, 'Electric Sheep'). Product/project name in the visualizer field, no register entry confirmed in this pass.",
+      "term": "Electric Sheep"
+    },
+    {
+      "kind": "product name",
+      "owner": "Gordon Williams / RabidHaMsTeR.Org",
+      "replacement": "An original morphing-scene name, e.g. 'Morph Field'",
+      "risk": "change-advised",
+      "source": "Successor to the R4 music visualizer, 'an animated music-reactive visualization system' (RabidHaMsTeR.Org via contemporary visualizer listings). Coined product name, no register entry confirmed in this pass.",
+      "term": "Morphyre"
+    },
+    {
+      "kind": "product name",
+      "owner": "Gordon Williams / RabidHaMsTeR.Org",
+      "replacement": "An original short engine name of your own",
+      "risk": "change-advised",
+      "source": "Standalone OpenGL music visualizer by Gordon Williams of RabidHaMsTeR.Org (contemporary visualizer listings; Softonic's R4 Visualizer page). Short product name — weak on its own and heavily reused in other fields, but it is a named visualizer; no register entry confirmed in this pass.",
+      "term": "R4"
+    },
+    {
+      "kind": "product name",
+      "owner": "VSXu project (open source)",
+      "replacement": "An original modular-engine name of your own",
+      "risk": "change-advised",
+      "source": "Open-source modular real-time music visualizer ('Visual System Expander'), an environment for running visual presets (project docs and visualizer roundups). Coined product name, no register entry confirmed in this pass. Shipping the actual engine is a license question, not a naming one.",
+      "term": "VSXu"
+    },
+    {
+      "kind": "product name",
+      "owner": "Tron Quixote (original release, © 2011); current App Store publisher listed as Patrick Lynn",
+      "replacement": "Keep your own names — 'Le'DeviantScope' and 'Lumi-Dancer' are already distinct; do not coin feature names from 'luminance'",
+      "risk": "change-advised",
+      "source": "The direct competitor: iOS video-effects/visualizer app by Tron Quixote, released Feb 2011, 'modeled after classic analog synth hardware and designed for live performances' (App Store listing data via MWM; 2011 launch coverage). No trademark registration was found in this pass — this is a famous-in-niche product name, and Le'DeviantScope/Lumi-Dancer naming must never echo it (no 'Luminance' + '-er' coinages for features). Its own UI vocabulary (Decay and Threshold sliders, light/dark channels) is generic functional wording.",
+      "term": "Luminancer"
+    },
+    {
+      "kind": "product name",
+      "owner": "Resolume B.V.",
+      "replacement": "An original live-visuals name of your own",
+      "risk": "change-advised",
+      "source": "The VJ-industry standard live visual software (resolume.com); third-party vendors state 'Resolume is a trademark or registered trademark of Resolume B.V.' Product name; specific register numbers not pulled in this pass.",
+      "term": "Resolume"
+    },
+    {
+      "kind": "product name",
+      "owner": "Resolume B.V.",
+      "replacement": "An original pro-edition name of your own",
+      "risk": "change-advised",
+      "source": "Resolume's mapping/DMX edition (resolume.com). Product name; see 'Resolume' entry on mark status.",
+      "term": "Resolume Arena"
+    },
+    {
+      "kind": "product name",
+      "owner": "Resolume B.V.",
+      "replacement": "An original standard-edition name of your own",
+      "risk": "change-advised",
+      "source": "Resolume's clip-mixing edition (resolume.com). Product name; see 'Resolume' entry on mark status.",
+      "term": "Resolume Avenue"
+    },
+    {
+      "kind": "product name",
+      "owner": "Resolume B.V.",
+      "replacement": "An original patcher/builder name of your own",
+      "risk": "change-advised",
+      "source": "Resolume's node-based patcher for building generators and effects for Avenue/Arena (resolume.com). Product name; bare 'Wire' alone is generic.",
+      "term": "Resolume Wire"
+    },
+    {
+      "kind": "feature name",
+      "owner": "Resolume B.V.",
+      "replacement": "Name your own format originally, e.g. the existing '.ddviz' style",
+      "risk": "change-advised",
+      "source": "Resolume's proprietary video codec, built for multi-layer HD playback in Resolume (resolume.com and VJ-software comparisons). Coined codec name; claiming DXV compatibility/support is a nominative compatibility statement, branding an own codec 'DXV' is not. No register entry confirmed in this pass.",
+      "term": "DXV"
+    },
+    {
+      "kind": "product name",
+      "owner": "Derivative Inc.",
+      "replacement": "An original node/builder name of your own",
+      "risk": "change-advised",
+      "source": "USPTO Serial 85038891, REGISTERED AND RENEWED (2021), for 'computer software for the creation and distribution of realtime, interactive animation, visuals and audio'; Derivative and third parties style it a registered trademark of Derivative Inc. Registered mark in the realtime-visuals field — never use as an own product/feature name; interop references ('exports to TouchDesigner') are nominative.",
+      "term": "TouchDesigner"
+    },
+    {
+      "kind": "product name",
+      "owner": "VIDVOX",
+      "replacement": "An original modular-rig name of your own",
+      "risk": "change-advised",
+      "source": "VIDVOX's modular macOS VJ software (current version VDMX6, vidvox.net). Coined product name, no register entry confirmed in this pass.",
+      "term": "VDMX"
+    },
+    {
+      "kind": "product name",
+      "owner": "ArKaos",
+      "replacement": "An original live-mixer name of your own",
+      "risk": "change-advised",
+      "source": "ArKaos's live video mixer (GrandVJ / GrandVJ XT with VideoMapper), long sold for DJ/VJ performance (arkaos.com; VJ-software comparisons). Product name, no register entry confirmed in this pass.",
+      "term": "GrandVJ"
+    },
+    {
+      "kind": "product name",
+      "owner": "GarageCube",
+      "replacement": "An original layer-mixer name of your own",
+      "risk": "change-advised",
+      "source": "GarageCube's macOS VJ application, a layer-based live mixing tool sold since the 2000s (garagecube.com). Product name, no register entry confirmed in this pass.",
+      "term": "Modul8"
+    },
+    {
+      "kind": "product name",
+      "owner": "Synesthesia (live music visualizer vendor)",
+      "replacement": "An original senses-blending name, e.g. 'Sound in Color'",
+      "risk": "change-advised",
+      "source": "Commercial audio-reactive visualizer built on pixel shaders, sold with 80+ built-in 'scenes' and a scene marketplace (synesthesia.live; VJ-software comparisons). The word is an ordinary medical/art term, but as a visualizer product name it is taken in this exact field; no register entry confirmed in this pass.",
+      "term": "Synesthesia"
+    },
+    {
+      "kind": "product name",
+      "owner": "Magic Music Visuals (Interactive Sonification / Magic vendor)",
+      "replacement": "An original modular-visualizer name of your own",
+      "risk": "change-advised",
+      "source": "Commercial modular audio-reactive visualizer for Windows/macOS, sold as 'Magic' / 'Magic Music Visuals' (magicmusicvisuals.com). Full-phrase product name; the single word 'Magic' alone is generic. No register entry confirmed in this pass.",
+      "term": "Magic Music Visuals"
+    },
+    {
+      "kind": "product name",
+      "owner": "CoGe project (Lóránd Szécsényi / CoGe team)",
+      "replacement": "An original environment name of your own",
+      "risk": "change-advised",
+      "source": "Semi-modular macOS VJ environment for real-time video mixing and compositing (coge.lovqc.hu; VJ Union software guide). Coined product name, no register entry confirmed in this pass.",
+      "term": "CoGe"
+    },
+    {
+      "kind": "product name",
+      "owner": "Digital Essence (HeavyM)",
+      "replacement": "An original mapping-tool name of your own",
+      "risk": "change-advised",
+      "source": "Commercial projection-mapping software with 1,000+ built-in generative effects and audio reactivity (heavym.net). Coined product name, no register entry confirmed in this pass.",
+      "term": "HeavyM"
+    },
+    {
+      "kind": "product name",
+      "owner": "GarageCube / 1024 architecture",
+      "replacement": "An original mapping-tool name of your own",
+      "risk": "change-advised",
+      "source": "Commercial projection/LED mapping software for macOS and Windows (madmapper.com; VJ-software comparisons). Coined product name, no register entry confirmed in this pass.",
+      "term": "MadMapper"
+    },
+    {
+      "kind": "product name",
+      "owner": "Max MP (Max Kharitonov)",
+      "replacement": null,
+      "risk": "nominative",
+      "source": "The dominant Android music player (Google Play listing, com.maxmpz.audioplayer); its visualization is MilkDrop-compatible (.milk presets and spectrum). Naming the actual player — e.g. in compatibility or comparison copy — is nominative; never brand an own feature 'Poweramp'. No register entry confirmed in this pass.",
+      "term": "Poweramp"
+    },
+    {
+      "kind": "product name",
+      "owner": "Sparkine Labs (Perfect Apps)",
+      "replacement": "An original overlay-visualizer name of your own",
+      "risk": "change-advised",
+      "source": "Android app that puts a music visualizer on the phone's navigation/status bar (Google Play listing, com.perfectapps.muviz). Coined product name in the exact Android-visualizer field, no register entry confirmed in this pass.",
+      "term": "Muviz"
+    },
+    {
+      "kind": "product name",
+      "owner": "Sparkine Labs (Perfect Apps)",
+      "replacement": "An original edge-visualizer name of your own",
+      "risk": "change-advised",
+      "source": "Muviz's edge-of-screen live visualizer variant for Android (vendor listings and 2026 visualizer roundups). Product name, no register entry confirmed in this pass.",
+      "term": "Muviz Edge"
+    },
+    {
+      "kind": "product name",
+      "owner": "Daaw (Avee team)",
+      "replacement": "An original player name of your own",
+      "risk": "change-advised",
+      "source": "Android player/visualizer with spectrum templates and video export (Google Play listing, com.daaw.avee, 'Avee Music Player (Pro)'). Product name, no register entry confirmed in this pass.",
+      "term": "Avee Music Player"
+    },
+    {
+      "kind": "product name",
+      "owner": "AICore Software",
+      "replacement": "An original analyzer name of your own",
+      "risk": "change-advised",
+      "source": "Android 'hybrid audio player with stereo, spectrographic, interactive 3D music visualizer' (Google Play listing, com.aicore.spectrolizer). Coined product name one syllable from the generic 'spectrum analyzer' — the closest naming neighbor to Le'DeviantScope's Spectrum type; keep clear distance. No register entry confirmed in this pass.",
+      "term": "Spectrolizer"
+    },
+    {
+      "kind": "feature name",
+      "owner": "AICore Software (Spectrolizer)",
+      "replacement": "An original mirror-mode name, e.g. 'Pyramid Mirror'",
+      "risk": "change-advised",
+      "source": "One of Spectrolizer's named View Modes, alongside 'Kaleidoscope' and 'dB Analyzer', in its Google Play listing (com.aicore.spectrolizer). Vendor feature name; no register entry confirmed in this pass. 'Reflector' alone is generic.",
+      "term": "Pyramidal Reflector"
+    }
+  ],
+  "tooltip_phrases": []
+}

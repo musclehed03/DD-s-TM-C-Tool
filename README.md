@@ -69,6 +69,17 @@ What v0.1.0 actually does:
 
 [Flow-Tube: Dollhouse Deviants Tuned](https://github.com/musclehed03/Flow-Desktop) — our own music-video-first player gets audited first, in the open.
 
+## Bring your own database — coverage is only what you feed it
+
+**This tool only checks against the registries you give it.** A clean report means "no matches in the databases loaded for this run" — nothing more. It does not mean your product is clear in your market, your country, or anyone else's.
+
+The bundled seed registries cover the trades they were built from, and no others:
+
+- `tmc/data/protected.json` — big music-player interfaces (Spotify, Apple, TIDAL, YouTube Music…), from a music-player audit.
+- `tmc/data/protected-visualizers.json` — audio-visualizer products and terminology (SoundSpectrum, MilkDrop, projectM, VJ software…), from a visualizer-app audit.
+
+If your product lives in a different trade — sports, food, finance, tennis websites, anything — **populate the tool with your own trade-specific registry** (same JSON schema, passed with `--registry`) before trusting a run. Marks are trade-specific: a name that is free in music software may be registered and defended in yours. Skipping this step and treating a clean report as clearance for your market is using the tool wrong, and the miss is on the database you didn't bring, not on the tool.
+
 ## Honest limits
 
 This tool produces a sourced risk audit. It is **not** legal advice and not a lawyer's clearance. Trademark checks query/link real registers (USPTO etc.) rather than guessing.
